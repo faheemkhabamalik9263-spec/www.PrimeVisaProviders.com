@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>Visa Application | Europe & Arab Countries</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(145deg, #0f2027, #2c5364);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea, #764ba2, #ff6b6b);
+            padding: 30px 20px;
+            color: white;
+            text-align: center;
+            border-bottom: 6px solid gold;
+        }
+
+        .reg-info {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            font-family: 'Noto Nastaliq Urdu', serif;
+            line-height: 2.2;
+            border: 1px solid white;
+        }
+
+        .country-images {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .country-images img {
+            width: 45px; height: 45px; border-radius: 50%; border: 2px solid white;
+        }
+
+        .airplane {
+            position: absolute; top: 100px; left: -100px; font-size: 3rem; color: white;
+            z-index: 100; pointer-events: none; animation: fly 5s linear infinite;
+        }
+        @keyframes fly {
+            0% { left: -100px; transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+            100% { left: 110%; transform: translateY(0); }
+        }
+
+        .form-section { padding: 30px; background: #fdfdfd; }
+        .form-group {
+            background: #fff; padding: 20px; border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin-bottom: 20px;
+            border-left: 8px solid #764ba2;
+        }
+        label { display: block; font-weight: 600; margin-bottom: 10px; color: #333; }
+        input, select, textarea { width: 100%; padding: 12px 15px; border-radius: 30px; border: 1px solid #ddd; outline: none; font-family: inherit; }
+        textarea { border-radius: 20px; height: 100px; resize: none; }
+
+        .wa-box {
+            text-align: center; padding: 20px; background: #f0fff4;
+            border-radius: 25px; border: 2px dashed #25D366; margin-top: 10px;
+        }
+        .wa-btn {
+            background: #25D366; color: white; width: 80px; height: 80px; border-radius: 50%;
+            display: inline-flex; justify-content: center; align-items: center;
+            font-size: 45px; cursor: pointer; box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+            border: 4px solid white; animation: pulse 2s infinite;
+        }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        
+        .wa-text {
+            color: #128C7E; font-weight: bold; margin-top: 15px; font-family: 'Noto Nastaliq Urdu', serif; font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="airplane"><i class="fas fa-plane"></i></div>
+
+    <div class="container">
+        <div class="header">
+            <div class="reg-info">
+                <p>🇵🇰 یہ ویب سائٹ حکومتِ پاکستان سے رجسٹرڈ شدہ ہے</p>
+                <p>⭐ 5 لاکھ سے زائد لوگ اسے استعمال کر رہے ہیں</p>
+            </div>
+            <div class="country-images">
+                <img src="https://flagcdn.com/w320/sa.png"><img src="https://flagcdn.com/w320/ae.png"><img src="https://flagcdn.com/w320/gb.png">
+                <img src="https://flagcdn.com/w320/fr.png"><img src="https://flagcdn.com/w320/de.png"><img src="https://flagcdn.com/w320/it.png">
+            </div>
+            <h1>Visa Application Portal</h1>
+        </div>
+
+        <div class="form-section">
+            <form id="visaForm">
+                <div class="form-group">
+                    <label>Full Name (پورا نام)</label>
+                    <input type="text" id="userName" placeholder="Name">
+                </div>
+
+                <div class="form-group">
+                    <label>Gmail Address (ای میل)</label>
+                    <input type="email" id="userEmail" placeholder="example@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label>ID Card Number (شناختی کارڈ نمبر)</label>
+                    <input type="text" id="userCNIC" placeholder="42101-0000000-0">
+                </div>
+
+                <div class="form-group">
+                    <label>Religion & Fiqh (مذہب اور فقہ)</label>
+                    <div style="display: flex; gap: 10px;">
+                        <select id="userReligion">
+                            <option>Muslim</option><option>Non-Muslim</option>
+                        </select>
+                        <select id="userFiqh">
+                            <option>Hanafi</option><option>Ahl-e-Hadith</option><option>Jafari</option><option>Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Education (تعلیم)</label>
+                    <input type="text" id="userEdu" placeholder="Education Level">
+                </div>
+
+                <div class="form-group">
+                    <label>Select Province (صوبہ)</label>
+                    <select id="province" onchange="updateDistricts()">
+                        <option value="">-- Choose Province --</option>
+                        <option value="Punjab">Punjab (پنجاب)</option>
+                        <option value="Sindh">Sindh (سندھ)</option>
+                        <option value="KPK">KPK (خیبر پختونخوا)</option>
+                        <option value="Balochistan">Balochistan (بلوچستان)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Select District (ضلع)</label>
+                    <select id="district">
+                        <option value="">-- Select District --</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Destination Country (منزل کا ملک)</label>
+                    <select id="userCountry">
+                        <option value="" disabled selected>-- Select Country --</option>
+                        <optgroup label="Arab Countries">
+                            <option>Saudi Arabia</option><option>UAE / Dubai</option><option>Qatar</option><option>Kuwait</option><option>Bahrain</option><option>Oman</option>
+                        </optgroup>
+                        <optgroup label="Europe">
+                            <option>United Kingdom</option><option>Germany</option><option>France</option><option>Italy</option><option>Spain</option><option>Netherlands</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>What do you want to do? (آپ کیا کرنا چاہتے ہیں؟)</label>
+                    <textarea id="userIntent" placeholder="تفصیل لکھیں..."></textarea>
+                </div>
+
+                <div class="wa-box">
+                    <div class="wa-btn" onclick="sendWhatsApp()">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="wa-text">صارفین واٹس ایپ پر کلک کرکے فارم جمع کرائیں</div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const districtData = {
+            "Punjab": ["Lahore", "Faisalabad", "Multan", "Rawalpindi", "Mianwali", "Sargodha", "Gujranwala", "Sialkot", "Bahawalpur", "Jhang", "Sheikhupura"],
+            "Sindh": ["Karachi", "Hyderabad", "Sukkur", "Larkana", "Mirpur Khas", "Nawabshah", "Thatta"],
+            "KPK": ["Peshawar", "Abbottabad", "Mardan", "Swat", "Kohat", "Mansehra", "Nowshera"],
+            "Balochistan": ["Quetta", "Gwadar", "Turbat", "Sibi", "Khuzdar", "Chaman", "Ziarat"]
+        };
+
+        function updateDistricts() {
+            const province = document.getElementById('province').value;
+            const districtSelect = document.getElementById('district');
+            districtSelect.innerHTML = '<option value="">-- Select District --</option>';
+            if (province && districtData[province]) {
+                districtData[province].forEach(dist => {
+                    const opt = document.createElement('option');
+                    opt.value = dist; opt.innerText = dist;
+                    districtSelect.appendChild(opt);
+                });
+            }
+        }
+
+        function sendWhatsApp() {
+            const name = document.getElementById('userName').value;
+            const email = document.getElementById('userEmail').value;
+            const cnic = document.getElementById('userCNIC').value;
+            const prov = document.getElementById('province').value;
+            const dist = document.getElementById('district').value;
+            const country = document.getElementById('userCountry').value;
+            const intent = document.getElementById('userIntent').value;
+
+            if (!name || !cnic || !country) { alert("Please fill Name, CNIC and Country!"); return; }
+
+            const myNumber = "97335160094"; 
+            let msg = `📋 *New Application*%0A`;
+            msg += `👤 *Name:* ${encodeURIComponent(name)}%0A`;
+            msg += `📧 *Email:* ${encodeURIComponent(email)}%0A`;
+            msg += `🆔 *CNIC:* ${encodeURIComponent(cnic)}%0A`;
+            msg += `📍 *Location:* ${dist}, ${prov}%0A`;
+            msg += `🌍 *To:* ${encodeURIComponent(country)}%0A`;
+            msg += `📝 *Goal:* ${encodeURIComponent(intent)}%0A`;
+            msg += `%0A⭐ *Registered Portal*`;
+
+            window.open(`https://wa.me/${myNumber}?text=${msg}`, '_blank');
+        }
+    </script>
+</body>
+</html>
